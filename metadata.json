@@ -1,0 +1,7 @@
+{
+  "name": "FarmSense",
+  "description": "AI-powered crop disease diagnosis and advisory tool for West African smallholder farmers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
